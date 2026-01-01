@@ -13,3 +13,19 @@ this is minimal rag implementation of the RAG model question answering
 
 3) Activate the env: 
 $ conda activate mini-rag-app
+###
+$
+
+### Install the requiered packages:
+
+$ pip install -r requirements.txt 
+
+### Setup the enviroment varables
+
+$ cp .env1.examples .env1
+
+'''
+set your env variables in the .env1 file  like openai key
+'''
+
+
